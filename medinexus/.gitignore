@@ -1,0 +1,7 @@
+node_modules
+telemedicine-frontend/dist
+.env
+.medinexus-db.json
+.medinexus-db.json.tmp
+.jwt-secret
+.data-key
